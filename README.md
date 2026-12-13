@@ -52,8 +52,8 @@ weather-forecasting-lstm-django/
 
 ## ⚙️ Installation & Usage
 # 1️⃣ Clone the repo
-git clone https://github.com/<your-username>/weather-forecasting-lstm-django.git
-cd weather-forecasting-lstm-django
+git clone https://github.com/omarhatem44/django-lstm-weather-forecast.git
+cd django-lstm-weather-forecast
 
 # 2️⃣ Create a virtual environment
 python -m venv venv
@@ -82,6 +82,11 @@ python manage.py runserver
 
 ## 🤝 Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you’d like to change.
+
+## 👤 Author
+
+**Omar Hatem Mohamed** · Machine Learning Engineer  
+[GitHub](https://github.com/omarhatem44) · [LinkedIn](https://www.linkedin.com/in/omar-hatem-mohamed) · oellaban03@gmail.com
 
 ## 📜 License
 This project is licensed under the MIT License.
